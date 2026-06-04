@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CB Shuttle Run Helper</string>
+    <string name="tab_report">Report</string>
+    <string name="tab_history">History</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Report sections -->
+    <string name="section_gait">Gait Mechanics</string>
+    <string name="section_fatigue">Fatigue Analysis</string>
+    <string name="section_injury">Injury Risk</string>
+    <string name="section_recovery">Recovery</string>
+    <string name="section_derived">Derived Metrics</string>
+
+    <string name="gct_disclaimer">Wrist sensor estimate (±40%%). Not clinically validated.</string>
+    <string name="no_session">No session yet</string>
+    <string name="best_record">Best record</string>
+    <string name="no_records">No records yet.\nStart your first test!</string>
+    <string name="export_csv">Export CSV</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CB 셔틀런 헬퍼</string>
+    <string name="tab_report">리포트</string>
+    <string name="tab_history">기록</string>
+    <string name="tab_settings">설정</string>
+
+    <!-- Report sections -->
+    <string name="section_gait">보행 역학</string>
+    <string name="section_fatigue">피로 분석</string>
+    <string name="section_injury">부상 위험</string>
+    <string name="section_recovery">회복</string>
+    <string name="section_derived">파생 지표</string>
+
+    <string name="gct_disclaimer">손목 센서 추정값 (±40%%). 임상 검증되지 않음.</string>
+    <string name="no_session">아직 세션이 없습니다</string>
+    <string name="best_record">최고 기록</string>
+    <string name="no_records">아직 기록이 없습니다\n첫 테스트를 시작해보세요!</string>
+    <string name="export_csv">CSV 내보내기</string>
+</resources>

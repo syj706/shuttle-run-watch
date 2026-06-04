@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Documents 폴더에 세션 JSON 저장 -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <!-- v2.0.4: MediaPlayer 음원 재생 시 일부 OEM에서 필요 -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <!-- WHY(audit 2026-06-03): 삼성 Freecess 등 OEM 배터리 절전이 백그라운드 메시지 수신을
+         freeze하는 문제 완화 — 사용자가 배터리 최적화 예외로 등록할 수 있게 -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <activity
+            android:name=".PhoneMainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- WHY(audit 2026-06-03): 워치 RemoteActivityHelper가 이 앱을 foreground로 깨우는 deep link.
+                 foreground가 되면 in-process MessageClient 리스너가 등록되어 워치 시작 명령을 확실히 받는다. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="shuttlerun" android:host="open" />
+            </intent-filter>
+        </activity>
+
+        <!-- 워치에서 오는 메시지 수신 -->
+        <!-- WHY(v2.2.8): BIND_LISTENER 권한 추가 — Google Play Services만 호출 가능하도록 제한 (외부 앱 주입 방지) -->
+        <service
+            android:name=".WatchListenerService"
+            android:exported="true"
+            android:permission="com.google.android.gms.permission.BIND_LISTENER">
+            <intent-filter>
+                <action android:name="com.google.android.gms.wearable.MESSAGE_RECEIVED" />
+                <data
+                    android:scheme="wear"
+                    android:host="*"
+                    android:pathPrefix="/shuttle" />
+            </intent-filter>
+        </service>
+
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+    </application>
+</manifest>

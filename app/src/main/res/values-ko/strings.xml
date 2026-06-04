@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CB 셔틀런 헬퍼</string>
+    <string name="start">시작</string>
+    <string name="stop">중지</string>
+    <string name="pause">일시정지</string>
+    <string name="resume">계속</string>
+    <string name="stage">단계</string>
+    <string name="rep">회</string>
+    <string name="score">점</string>
+    <string name="total_reps">총 회수</string>
+    <string name="elapsed_time">경과시간</string>
+    <string name="heart_rate">심박수</string>
+    <string name="distance">거리</string>
+    <string name="quick_start">빠른시작</string>
+    <string name="settings">설정</string>
+    <string name="history">기록</string>
+    <string name="result">결과</string>
+    <string name="vo2max">VO2max</string>
+    <string name="recovery_hr">회복심박</string>
+    <string name="personal_record">개인기록</string>
+    <string name="gender_male">남</string>
+    <string name="gender_female">여</string>
+    <string name="age">나이</string>
+    <string name="target_score">목표점수</string>
+    <string name="shuttle_distance">왕복거리</string>
+
+    <!-- 온보딩 -->
+    <string name="onboarding_title">CB 셔틀런 헬퍼</string>
+    <string name="onboarding_subtitle">소방공무원 체력시험\n왕복오래달리기 도우미</string>
+    <string name="onboarding_start">시작하기</string>
+    <string name="gender">성별</string>
+    <string name="body_weight">체중</string>
+
+    <!-- 홈 -->
+    <string name="shuttle_run_title">왕복오래달리기</string>
+    <string name="training">훈련</string>
+    <string name="debug">디버그</string>
+    <string name="distance_calibration">거리 측정</string>
+    <string name="weekly_turns">이번 주 턴: %1$d/%2$d</string>
+    <string name="workload_ratio">부하비 %1$.1f %2$s</string>
+    <string name="acwr_not_target">경고 참고용 — 목표값 아님</string>
+
+    <!-- 운동 -->
+    <string name="preparing">준비</string>
+    <string name="paused">일시정지</string>
+    <string name="new_pr">NEW PR!</string>
+    <string name="stop_confirm">종료</string>
+    <string name="cancel">취소</string>
+
+    <!-- 설정 -->
+    <string name="beep_vibration">비프 진동</string>
+    <string name="beep_vibration_desc">매 왕복마다 진동</string>
+    <string name="beep_guide">비프 안내</string>
+    <string name="guide_tts">음성</string>
+    <string name="guide_vibration">진동</string>
+    <string name="guide_off">끄기</string>
+    <string name="profile_section">프로필</string>
+    <string name="training_section">훈련</string>
+    <string name="weekly_turn_limit">주간 턴 제한</string>
+    <string name="max_hr">최대 심박수</string>
+    <string name="impact_correction">충격 보정</string>
+
+    <!-- 훈련 -->
+    <string name="recovering">회복 중</string>
+    <string name="target_hr">목표 %1$d</string>
+    <string name="recovery_slow">회복 속도 저하</string>
+    <string name="stop_recommended">종료 권장</string>
+
+    <!-- 기록 -->
+    <string name="no_records">아직 기록이 없습니다\n첫 테스트를 시작해보세요!</string>
+
+    <!-- TTS -->
+    <string name="tts_level">레벨 %1$d</string>
+    <string name="tts_finished">종료. %1$d단계 %2$d회</string>
+</resources>

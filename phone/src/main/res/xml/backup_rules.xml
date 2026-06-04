@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- SharedPreferences (설정, 온보딩 등) -->
+    <include domain="sharedpref" path="." />
+    <!-- Room DB (세션 메타데이터) -->
+    <include domain="database" path="shuttle_run_phone.db" />
+    <!-- 세션 JSON 파일 -->
+    <include domain="external" path="Documents/ShuttleRun" />
+</full-backup-content>

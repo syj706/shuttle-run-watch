@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CB Shuttle Run Helper</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="stage">Level</string>
+    <string name="rep">rep</string>
+    <string name="score">pts</string>
+    <string name="total_reps">Total reps</string>
+    <string name="elapsed_time">Elapsed</string>
+    <string name="heart_rate">Heart rate</string>
+    <string name="distance">Distance</string>
+    <string name="quick_start">Quick start</string>
+    <string name="settings">Settings</string>
+    <string name="history">History</string>
+    <string name="result">Result</string>
+    <string name="vo2max">VO2max</string>
+    <string name="recovery_hr">Recovery HR</string>
+    <string name="personal_record">Personal record</string>
+    <string name="gender_male">M</string>
+    <string name="gender_female">F</string>
+    <string name="age">Age</string>
+    <string name="target_score">Target score</string>
+    <string name="shuttle_distance">Shuttle distance</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">CB Shuttle Run Helper</string>
+    <string name="onboarding_subtitle">Firefighter fitness test\nBeep test assistant</string>
+    <string name="onboarding_start">Get Started</string>
+    <string name="gender">Gender</string>
+    <string name="body_weight">Weight</string>
+
+    <!-- Home -->
+    <string name="shuttle_run_title">Beep Test</string>
+    <string name="training">Training</string>
+    <string name="debug">Debug</string>
+    <string name="distance_calibration">Measure distance</string>
+    <string name="weekly_turns">Week turns: %1$d/%2$d</string>
+    <string name="workload_ratio">ACWR %1$.1f %2$s</string>
+    <string name="acwr_not_target">For reference only — not a target</string>
+
+    <!-- Workout -->
+    <string name="preparing">Ready</string>
+    <string name="paused">Paused</string>
+    <string name="new_pr">NEW PR!</string>
+    <string name="stop_confirm">Stop</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Settings -->
+    <string name="beep_vibration">Beep vibration</string>
+    <string name="beep_vibration_desc">Vibrate on each rep</string>
+    <string name="beep_guide">Beep guide</string>
+    <string name="guide_tts">Voice</string>
+    <string name="guide_vibration">Vibration</string>
+    <string name="guide_off">Off</string>
+    <string name="profile_section">Profile</string>
+    <string name="training_section">Training</string>
+    <string name="weekly_turn_limit">Weekly turn limit</string>
+    <string name="max_hr">Max heart rate</string>
+    <string name="impact_correction">Impact correction</string>
+
+    <!-- Training -->
+    <string name="recovering">Recovering</string>
+    <string name="target_hr">Target %1$d</string>
+    <string name="recovery_slow">Recovery slowing</string>
+    <string name="stop_recommended">Stop recommended</string>
+
+    <!-- History -->
+    <string name="no_records">No records yet.\nStart your first test!</string>
+
+    <!-- TTS -->
+    <string name="tts_level">Level %1$d</string>
+    <string name="tts_finished">Done. Level %1$d, %2$d reps</string>
+</resources>

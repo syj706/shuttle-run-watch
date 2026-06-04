@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+**/build/
+/local.properties
+/.idea/
+.DS_Store
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.jks
+gradle.properties
+
+# 저작권 공식 음원 — repo에 포함 금지. 사용자가 직접 넣되 커밋되지 않도록 무시.
+# (없으면 합성 비프 shuttle_run_beeps.ogg 가 자동 사용됨 — README 참조)
+**/res/raw/shuttle_run_official.*
+
+# 로컬 DB 백업 (개인 운동 데이터) — 추적 금지
+_backup/
+*.db
